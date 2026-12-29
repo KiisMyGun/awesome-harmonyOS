@@ -271,6 +271,7 @@ OpenHarmony PC Developer 社区的[「鸿蒙应用开发」文档](https://ohpcd
 | **WordCraft** | WordCraft 是开源文字处理器（Rust + egui/eframe 桌面应用）。本项目将 WordCraft 移植到 H…（v3.5.1，Apache-2.0） | [下载链接](https://hmapp.atomgit.com/apps/59) |
 | **Joplin** | 基于 React Native 的笔记与待办应用，经 RNOH（react-native-harmony）桥接移植，按「存储→安…（v1.0.0，GPL-3.0-only） | [下载链接](https://hmapp.atomgit.com/apps/61) |
 | **OBsidian** | Using Obsidian on your HarmonyOS PC or tablet（v1.0.0，Other） | [下载链接](https://hmapp.atomgit.com/apps/63) |
+| **原格式文档翻译** | 纯血鸿蒙原生文档翻译（适配手机/平板/鸿蒙电脑），支持 12 种常见文档格式（单份最大 50 MB）与 16 种目标语言，尽量保留原排版（标题、段落、表格基本还在原位）；每天送 1 次免费翻译，原文件不保存在服务器提交后即删（非开源） | [应用市场下载](https://fanyidoc.drcn.agconnect.link/9download) · [网页版](https://fanyi.supertt.icu/) |
 
 ## 十、文件比较与传输工具
 
